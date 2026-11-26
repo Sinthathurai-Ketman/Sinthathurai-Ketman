@@ -2,7 +2,7 @@
 
 ### 💻 Computer Science Undergraduate | Aspiring Full Stack Developer
 
-Welcome to my GitHub profile! I'm a third-year Computer Science undergraduate at **South Eastern University of Sri Lanka**, passionate about software development, problem-solving, and building useful real-world applications.
+Welcome to my GitHub profile! I'm a fourth-year Computer Science undergraduate at **South Eastern University of Sri Lanka**, passionate about software development, problem-solving, and building useful real-world applications.
 
 ## 🚀 About Me
 
