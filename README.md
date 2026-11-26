@@ -1,16 +1,70 @@
-## Hi there 👋
+# Hi there, I'm Sinthathurai Ketman! 👋
 
-<!--
-**Sinthathurai-Ketman/Sinthathurai-Ketman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Undergraduate | Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a third-year Computer Science undergraduate at **South Eastern University of Sri Lanka**, passionate about software development, problem-solving, and building useful real-world applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Undergraduate in BSc (Hons) Computer Science.
+- 💻 Interested in Full Stack Development and Software Engineering.
+- 🌱 Currently improving my programming and development skills.
+- 🔭 Working on academic and personal software projects.
+- 🤝 Interested in collaborating on innovative projects.
+- 🎯 My goal is to become a skilled Software Developer.
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- JavaScript
+- PHP
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+- PHP
+
+**Database**
+- MySQL
+
+**Tools & Technologies**
+- Visual Studio Code
+- XAMPP
+- Git
+- GitHub
+
+## 📂 Featured Projects
+
+### 1. Online External Course Registration System
+A web-based application developed to manage external course registrations, student information, and enrollment history.
+
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
+
+### 2. Tourist Management System
+A web-based system designed to support tourism-related information and management.
+
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
+
+### 3. Cyber Threat Detection Using Machine Learning
+An academic group project focused on detecting network intrusions using machine learning algorithms.
+
+## 📜 Certifications
+
+- Python for Beginners – University of Moratuwa, Sri Lanka (CODL)
+
+## 🌐 Languages
+
+- Tamil
+- English
+
+## 📫 Connect With Me
+
+- **GitHub:** [My GitHub Profile](https://github.com/YOUR_USERNAME)
+- **LinkedIn:** Add your LinkedIn profile URL here.
+
+---
+
+⭐ *Thank you for visiting my GitHub profile! Feel free to explore my repositories and connect with me.*
+
