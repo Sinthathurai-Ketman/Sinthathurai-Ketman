@@ -62,7 +62,7 @@ An academic group project focused on detecting network intrusions using machine 
 ## 📫 Connect With Me
 
 - **GitHub:** [My GitHub Profile](https://github.com/YOUR_USERNAME)
-- **LinkedIn:** [[My LinkedIn Profile]](www.linkedin.com/in/sinthathurai-ketman-665447380)
+- **LinkedIn:**[ www.linkedin.com/in/sinthathurai-ketman-665447380](www.linkedin.com/in/sinthathurai-ketman-665447380)
 
 ---
 
